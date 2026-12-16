@@ -114,7 +114,7 @@ Regression checks need no ESP32 hardware. Activate this project's ESP-IDF enviro
 -   **In case of a UDP connection the GCS must send at least one packet (e.g. MAVLink heart beat etc.) to the UDP port of the ESP32 to register as an endpoint. Add ESP32 as an UDP target in the GCS**
 -   Manually add a UDP target using the web interface
 
-## Further Support
+## Further Support on discord
 
 For questions or general chatting regarding DroneBridge for ESP32 please visit the Discord channel  
 <div>
