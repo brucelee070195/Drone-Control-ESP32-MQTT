@@ -119,7 +119,7 @@ Regression checks need no ESP32 hardware. Activate this project's ESP-IDF enviro
 For questions or general chatting regarding DroneBridge for ESP32 please visit the Discord channel  
 <div>
 <a href="https://discord.com/users/bruce00874_33956">
-<img src="bruce00874_33956/discord-logo-blue.png" width="200px">
+<img src="wiki/discord-logo-blue.png" width="200px">
 </a>
 </div>
 
